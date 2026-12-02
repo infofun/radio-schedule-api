@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "updated_at": "2026-12-02 10:05:20",
+  "date": "2026-12-03",
+  "updated_at": "2026-12-03 00:05:25",
   "channels": {
     "kbs1": [
       {
@@ -1564,7 +1564,7 @@
         "frequency": "91.9MHz"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start_time": "22:00",
         "end_time": "00:00",
         "frequency": "91.9MHz"
@@ -1784,7 +1784,7 @@
         "frequency": "107.7MHz"
       },
       {
-        "title": "두시탈출 컬투쇼",
+        "title": "NH농협생명과 함께하는 두시탈출 컬투쇼 안심돌봄콜 알리기 특집 [이게 무슨 전화야 이렇게 좋은 전화]",
         "start_time": "14:00",
         "end_time": "16:00",
         "frequency": "107.7MHz"
@@ -2985,7 +2985,7 @@
     "gugak": [
       {
         "title": "송지원의 국악산책(재)",
-        "start_time": "00:00",
+        "start_time": "",
         "end_time": "02:00",
         "frequency": "99.1MHz"
       },
@@ -3070,7 +3070,7 @@
     ],
     "obs": [
       {
-        "title": "(재) 모닝브레이크 3부",
+        "title": "(재) 모닝브레이크",
         "start_time": "00:00",
         "end_time": "01:00",
         "frequency": "99.9MHz"
@@ -3422,13 +3422,13 @@
     ],
     "ebs": [
       {
-        "title": "야사시이 초급 일본어",
+        "title": "타노시이 중급 일본어",
         "start_time": "05:00",
         "end_time": "05:20",
         "frequency": "104.5MHz"
       },
       {
-        "title": "초급 중국어",
+        "title": "중급 중국어",
         "start_time": "05:20",
         "end_time": "05:40",
         "frequency": "104.5MHz"
