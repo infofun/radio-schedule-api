@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07",
-  "updated_at": "2026-12-07 10:05:29",
+  "date": "2026-12-08",
+  "updated_at": "2026-12-08 00:05:23",
   "channels": {
     "kbs1": [
       {
@@ -2434,73 +2434,73 @@
     ],
     "tbs": [
       {
-        "title": "김형준의 골든팝스 1부",
+        "title": "계획정파",
         "start_time": "00:00",
         "end_time": "00:30",
         "frequency": "95.1MHz"
       },
       {
-        "title": "김형준의 골든팝스 2부",
+        "title": "계획정파",
         "start_time": "00:30",
         "end_time": "01:00",
         "frequency": "95.1MHz"
       },
       {
-        "title": "김형준의 골든팝스 3부",
+        "title": "계획정파",
         "start_time": "01:00",
         "end_time": "01:30",
         "frequency": "95.1MHz"
       },
       {
-        "title": "김형준의 골든팝스 4부",
+        "title": "계획정파",
         "start_time": "01:30",
         "end_time": "02:00",
         "frequency": "95.1MHz"
       },
       {
-        "title": "TBS 스페셜 (BGM) 1부",
+        "title": "계획정파",
         "start_time": "02:00",
         "end_time": "02:30",
         "frequency": "95.1MHz"
       },
       {
-        "title": "TBS 스페셜 (BGM) 2부",
+        "title": "계획정파",
         "start_time": "02:30",
         "end_time": "03:00",
         "frequency": "95.1MHz"
       },
       {
-        "title": "TBS 스페셜 (BGM) 3부",
+        "title": "계획정파",
         "start_time": "03:00",
         "end_time": "03:30",
         "frequency": "95.1MHz"
       },
       {
-        "title": "TBS 스페셜 (BGM) 4부",
+        "title": "계획정파",
         "start_time": "03:30",
         "end_time": "04:00",
         "frequency": "95.1MHz"
       },
       {
-        "title": "이가희의 라디오를 켜라 1부",
+        "title": "계획정파",
         "start_time": "04:00",
         "end_time": "04:30",
         "frequency": "95.1MHz"
       },
       {
-        "title": "이가희의 라디오를 켜라 2부",
+        "title": "계획정파",
         "start_time": "04:30",
         "end_time": "05:00",
         "frequency": "95.1MHz"
       },
       {
-        "title": "이가희의 라디오를 켜라 3부",
+        "title": "이가희의 라디오를 켜라 1부",
         "start_time": "05:00",
         "end_time": "05:30",
         "frequency": "95.1MHz"
       },
       {
-        "title": "이가희의 라디오를 켜라 4부",
+        "title": "이가희의 라디오를 켜라 2부",
         "start_time": "05:30",
         "end_time": "06:00",
         "frequency": "95.1MHz"
@@ -2730,86 +2730,44 @@
     ],
     "tbsefm": [
       {
-        "title": "Non-Stop Music Express 0000",
+        "title": "계획정파",
         "start_time": "00:00",
-        "end_time": "00:30",
-        "frequency": "101.3MHz"
-      },
-      {
-        "title": "Non-Stop Music Express 0030",
-        "start_time": "00:30",
         "end_time": "01:00",
         "frequency": "101.3MHz"
       },
       {
-        "title": "Non-Stop Music Express 0100",
+        "title": "계획정파",
         "start_time": "01:00",
-        "end_time": "01:30",
-        "frequency": "101.3MHz"
-      },
-      {
-        "title": "Non-Stop Music Express 0130",
-        "start_time": "01:30",
         "end_time": "02:00",
         "frequency": "101.3MHz"
       },
       {
-        "title": "Non-Stop Music Express 0200",
+        "title": "계획정파",
         "start_time": "02:00",
-        "end_time": "02:30",
-        "frequency": "101.3MHz"
-      },
-      {
-        "title": "Non-Stop Music Express 0230",
-        "start_time": "02:30",
         "end_time": "03:00",
         "frequency": "101.3MHz"
       },
       {
-        "title": "Non-Stop Music Express 0300",
+        "title": "계획정파",
         "start_time": "03:00",
-        "end_time": "03:30",
-        "frequency": "101.3MHz"
-      },
-      {
-        "title": "Non-Stop Music Express 0330",
-        "start_time": "03:30",
         "end_time": "04:00",
         "frequency": "101.3MHz"
       },
       {
-        "title": "Non-Stop Music Express 0400",
+        "title": "계획정파",
         "start_time": "04:00",
-        "end_time": "04:30",
-        "frequency": "101.3MHz"
-      },
-      {
-        "title": "Non-Stop Music Express 0430",
-        "start_time": "04:30",
         "end_time": "05:00",
         "frequency": "101.3MHz"
       },
       {
-        "title": "Non-Stop Music Express 0500",
+        "title": "天涯万里情 (천애만리정) 05 (Rerun) 1",
         "start_time": "05:00",
-        "end_time": "05:30",
-        "frequency": "101.3MHz"
-      },
-      {
-        "title": "Non-Stop Music Express 0530",
-        "start_time": "05:30",
         "end_time": "06:00",
         "frequency": "101.3MHz"
       },
       {
-        "title": "Non-Stop Music Express 0600",
+        "title": "天涯万里情 (천애만리정) 05 (Rerun) 3",
         "start_time": "06:00",
-        "end_time": "06:30",
-        "frequency": "101.3MHz"
-      },
-      {
-        "title": "Non-Stop Music Express 0630",
-        "start_time": "06:30",
         "end_time": "07:00",
         "frequency": "101.3MHz"
       },
@@ -2997,7 +2955,7 @@
     "gugak": [
       {
         "title": "송지원의 국악산책(재)",
-        "start_time": "00:00",
+        "start_time": "",
         "end_time": "02:00",
         "frequency": "99.1MHz"
       },
@@ -3068,7 +3026,7 @@
         "frequency": "99.1MHz"
       },
       {
-        "title": "구술프로젝트, 남기고 싶은 이야기 - 이영 명인",
+        "title": "황인찬의 글과 음악의 온도",
         "start_time": "21:00",
         "end_time": "22:00",
         "frequency": "99.1MHz"
@@ -3082,37 +3040,37 @@
     ],
     "obs": [
       {
-        "title": "(재) 모닝브레이크",
+        "title": "(재) 모닝브레이크 1부",
         "start_time": "00:00",
         "end_time": "01:00",
         "frequency": "99.9MHz"
       },
       {
-        "title": "(재) 오늘의 기후 스페셜 1부",
+        "title": "(재) 모닝브레이크 2부",
         "start_time": "01:00",
         "end_time": "02:00",
         "frequency": "99.9MHz"
       },
       {
-        "title": "(재) 오늘의 기후 스페셜 2부",
+        "title": "(재) 오늘의 기후 1부",
         "start_time": "02:00",
         "end_time": "03:00",
         "frequency": "99.9MHz"
       },
       {
-        "title": "(재) 고주룡의 참쉬운 경제 99.9",
+        "title": "(재) 오늘의 기후 2부",
         "start_time": "03:00",
         "end_time": "04:00",
         "frequency": "99.9MHz"
       },
       {
-        "title": "(재) 뮤직 EXPRESS 1부",
+        "title": "(재) 돈키오테 1부",
         "start_time": "04:00",
         "end_time": "05:00",
         "frequency": "99.9MHz"
       },
       {
-        "title": "(재) 뮤직 EXPRESS 2부",
+        "title": "(재) 돈키오테 2부",
         "start_time": "05:00",
         "end_time": "06:00",
         "frequency": "99.9MHz"
