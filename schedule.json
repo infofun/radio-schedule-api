@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-17",
-  "updated_at": "2026-12-17 10:05:20",
+  "date": "2026-12-18",
+  "updated_at": "2026-12-18 00:05:25",
   "channels": {
     "kbs1": [
       {
@@ -966,12 +966,12 @@
       {
         "title": "KBS 음악실",
         "start_time": "11:00",
-        "end_time": "12:00",
+        "end_time": "12:20",
         "frequency": "93.1MHz"
       },
       {
         "title": "생생클래식",
-        "start_time": "12:00",
+        "start_time": "12:20",
         "end_time": "14:00",
         "frequency": "93.1MHz"
       },
@@ -996,12 +996,12 @@
       {
         "title": "세상의 모든 음악",
         "start_time": "18:00",
-        "end_time": "20:00",
+        "end_time": "19:30",
         "frequency": "93.1MHz"
       },
       {
-        "title": "FM 실황음악",
-        "start_time": "20:00",
+        "title": "2026년 12월 클래식FM 실황특집 중계방송",
+        "start_time": "19:30",
         "end_time": "21:40",
         "frequency": "93.1MHz"
       },
@@ -1366,6 +1366,12 @@
       {
         "title": "여성시대 양희은, 김일중입니다",
         "start_time": "09:05",
+        "end_time": "10:30",
+        "frequency": "95.9MHz"
+      },
+      {
+        "title": "세계 이주노동자의 날 특집 다큐멘터리 <나의 이름은>",
+        "start_time": "10:30",
         "end_time": "11:00",
         "frequency": "95.9MHz"
       },
@@ -1552,7 +1558,7 @@
         "frequency": "91.9MHz"
       },
       {
-        "title": "IDOL RADIO 핫차트 아핫",
+        "title": "IDOL RADIO 시즌4",
         "start_time": "22:00",
         "end_time": "00:00",
         "frequency": "91.9MHz"
@@ -2728,10 +2734,264 @@
         "frequency": "95.1MHz"
       }
     ],
+    "tbsefm": [
+      {
+        "title": "Morning Groove 23 (Rerun) 3",
+        "start_time": "00:00",
+        "end_time": "00:30",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "Morning Groove 23 (Rerun) 4",
+        "start_time": "00:30",
+        "end_time": "01:00",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "MIXTAPE 1013 01 (Rerun) 1",
+        "start_time": "01:00",
+        "end_time": "01:30",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "MIXTAPE 1013 01 (Rerun) 2",
+        "start_time": "01:30",
+        "end_time": "02:00",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "10121013 02 (Rerun) 1",
+        "start_time": "02:00",
+        "end_time": "02:30",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "10121013 02 (Rerun) 2",
+        "start_time": "02:30",
+        "end_time": "03:00",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "10121013 02 (Rerun) 3",
+        "start_time": "03:00",
+        "end_time": "03:30",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "10121013 02 (Rerun) 4",
+        "start_time": "03:30",
+        "end_time": "04:00",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "首爾我來了 (Coming to Seoul) 04 (Rerun) 1",
+        "start_time": "04:00",
+        "end_time": "04:30",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "首爾我來了 (Coming to Seoul) 04 (Rerun) 2",
+        "start_time": "04:30",
+        "end_time": "05:00",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "天涯万里情 (천애만리정) 05 (Rerun) 1",
+        "start_time": "05:00",
+        "end_time": "06:00",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "天涯万里情 (천애만리정) 05 (Rerun) 3",
+        "start_time": "06:00",
+        "end_time": "07:00",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "Morning Groove 1",
+        "start_time": "07:00",
+        "end_time": "07:30",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "Morning Groove 2",
+        "start_time": "07:30",
+        "end_time": "08:00",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "Morning Groove 3",
+        "start_time": "08:00",
+        "end_time": "08:30",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "Morning Groove 4",
+        "start_time": "08:30",
+        "end_time": "09:00",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "MIXTAPE 1013 1",
+        "start_time": "09:00",
+        "end_time": "09:30",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "MIXTAPE 1013 2",
+        "start_time": "09:30",
+        "end_time": "10:00",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "10121013 1",
+        "start_time": "10:00",
+        "end_time": "10:30",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "10121013 2",
+        "start_time": "10:30",
+        "end_time": "11:00",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "10121013 3",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "10121013 4",
+        "start_time": "11:30",
+        "end_time": "12:00",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "首爾我來了 (Coming to Seoul) 1",
+        "start_time": "12:00",
+        "end_time": "12:30",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "首爾我來了 (Coming to Seoul) 2",
+        "start_time": "12:30",
+        "end_time": "13:00",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "天涯万里情 (천애만리정) 1",
+        "start_time": "13:00",
+        "end_time": "14:00",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "天涯万里情 (천애만리정) 3",
+        "start_time": "14:00",
+        "end_time": "15:00",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "Morning Groove 15 (Rerun) 1",
+        "start_time": "15:00",
+        "end_time": "15:30",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "Morning Groove 15 (Rerun) 2",
+        "start_time": "15:30",
+        "end_time": "16:00",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "Morning Groove 15 (Rerun) 3",
+        "start_time": "16:00",
+        "end_time": "16:30",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "Morning Groove 15 (Rerun) 4",
+        "start_time": "16:30",
+        "end_time": "17:00",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "MIXTAPE 1013 17 (Rerun) 1",
+        "start_time": "17:00",
+        "end_time": "17:30",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "MIXTAPE 1013 17 (Rerun) 2",
+        "start_time": "17:30",
+        "end_time": "18:00",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "10121013 18 (Rerun) 1",
+        "start_time": "18:00",
+        "end_time": "18:30",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "10121013 18 (Rerun) 2",
+        "start_time": "18:30",
+        "end_time": "19:00",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "10121013 18 (Rerun) 3",
+        "start_time": "19:00",
+        "end_time": "19:30",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "10121013 18 (Rerun) 4",
+        "start_time": "19:30",
+        "end_time": "20:00",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "首爾我來了 (Coming to Seoul) 20 (Rerun) 1",
+        "start_time": "20:00",
+        "end_time": "20:30",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "首爾我來了 (Coming to Seoul) 20 (Rerun) 2",
+        "start_time": "20:30",
+        "end_time": "21:00",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "天涯万里情 (천애만리정) 21 (Rerun) 1",
+        "start_time": "21:00",
+        "end_time": "22:00",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "天涯万里情 (천애만리정) 21 (Rerun) 3",
+        "start_time": "22:00",
+        "end_time": "23:00",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "Morning Groove 23 (Rerun) 1",
+        "start_time": "23:00",
+        "end_time": "23:30",
+        "frequency": "101.3MHz"
+      },
+      {
+        "title": "Morning Groove 23 (Rerun) 2",
+        "start_time": "23:30",
+        "end_time": "",
+        "frequency": "101.3MHz"
+      }
+    ],
     "gugak": [
       {
         "title": "송지원의 국악산책(재)",
-        "start_time": "00:00",
+        "start_time": "",
         "end_time": "02:00",
         "frequency": "99.1MHz"
       },
@@ -2796,7 +3056,7 @@
         "frequency": "99.1MHz"
       },
       {
-        "title": "FM국악당",
+        "title": "FM국악당 [광주]",
         "start_time": "20:00",
         "end_time": "21:00",
         "frequency": "99.1MHz"
@@ -2812,278 +3072,6 @@
         "start_time": "22:00",
         "end_time": "00:00",
         "frequency": "99.1MHz"
-      }
-    ],
-    "obs": [
-      {
-        "title": "(재) 모닝브레이크 3부",
-        "start_time": "00:00",
-        "end_time": "01:00",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "(재) 모닝브레이크 4부",
-        "start_time": "01:00",
-        "end_time": "02:00",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "(재) 오늘의 기후 1부",
-        "start_time": "02:00",
-        "end_time": "03:00",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "(재) 오늘의 기후 2부",
-        "start_time": "03:00",
-        "end_time": "04:00",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "(재) 돈키오테 1부",
-        "start_time": "04:00",
-        "end_time": "05:00",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "(재) 돈키오테 2부",
-        "start_time": "05:00",
-        "end_time": "06:00",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "오늘의 음악",
-        "start_time": "06:00",
-        "end_time": "07:00",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "김준호의 굿모닝 OBS 1부",
-        "start_time": "07:00",
-        "end_time": "07:30",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "김준호의 굿모닝 OBS 2부",
-        "start_time": "07:30",
-        "end_time": "08:00",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "김준호의 굿모닝 OBS 3부",
-        "start_time": "08:00",
-        "end_time": "08:30",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "김준호의 굿모닝 OBS 4부",
-        "start_time": "08:30",
-        "end_time": "09:00",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "모닝브레이크 1부",
-        "start_time": "09:00",
-        "end_time": "09:30",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "모닝브레이크 2부",
-        "start_time": "09:30",
-        "end_time": "10:00",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "OBS라디오 10시 뉴스",
-        "start_time": "10:00",
-        "end_time": "10:04",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "모닝브레이크 3부",
-        "start_time": "10:04",
-        "end_time": "10:30",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "모닝브레이크 4부",
-        "start_time": "10:30",
-        "end_time": "11:00",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "모닝브레이크 5부",
-        "start_time": "11:00",
-        "end_time": "11:30",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "모닝브레이크 6부",
-        "start_time": "11:30",
-        "end_time": "12:00",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "OBS라디오 정오 뉴스",
-        "start_time": "12:00",
-        "end_time": "12:04",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "뮤직 EXPRESS 1부",
-        "start_time": "12:04",
-        "end_time": "12:30",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "뮤직 EXPRESS 2부",
-        "start_time": "12:30",
-        "end_time": "13:00",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "뮤직 EXPRESS 3부",
-        "start_time": "13:00",
-        "end_time": "13:30",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "뮤직 EXPRESS 4부",
-        "start_time": "13:30",
-        "end_time": "14:00",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "OBS라디오 2시 뉴스",
-        "start_time": "14:00",
-        "end_time": "14:04",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "돈키오테 1부",
-        "start_time": "14:04",
-        "end_time": "14:30",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "돈키오테 2부",
-        "start_time": "14:30",
-        "end_time": "15:00",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "돈키오테 3부",
-        "start_time": "15:00",
-        "end_time": "15:30",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "돈키오테 4부",
-        "start_time": "15:30",
-        "end_time": "16:00",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "OBS라디오 4시 뉴스",
-        "start_time": "16:00",
-        "end_time": "16:04",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "파워라이브 1부",
-        "start_time": "16:04",
-        "end_time": "16:30",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "파워라이브 2부",
-        "start_time": "16:30",
-        "end_time": "17:00",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "파워라이브 3부",
-        "start_time": "17:00",
-        "end_time": "17:30",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "파워라이브 4부",
-        "start_time": "17:30",
-        "end_time": "18:00",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "오늘의 기후 1부",
-        "start_time": "18:00",
-        "end_time": "18:30",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "오늘의 기후 2부",
-        "start_time": "18:30",
-        "end_time": "19:00",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "오늘의 기후 3부",
-        "start_time": "19:00",
-        "end_time": "19:30",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "오늘의 기후 4부",
-        "start_time": "19:30",
-        "end_time": "20:00",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "논스톱 뮤직 1부",
-        "start_time": "20:00",
-        "end_time": "20:30",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "논스톱 뮤직 2부",
-        "start_time": "20:30",
-        "end_time": "21:00",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "논스톱 뮤직 3부",
-        "start_time": "21:00",
-        "end_time": "21:30",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "논스톱 뮤직 4부",
-        "start_time": "21:30",
-        "end_time": "22:00",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "OBS 뉴스10",
-        "start_time": "22:00",
-        "end_time": "22:30",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "나만의 Playlist",
-        "start_time": "22:30",
-        "end_time": "23:00",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "(재) 모닝브레이크 1부",
-        "start_time": "23:00",
-        "end_time": "23:30",
-        "frequency": "99.9MHz"
-      },
-      {
-        "title": "(재) 모닝브레이크 2부",
-        "start_time": "23:30",
-        "end_time": "",
-        "frequency": "99.9MHz"
       }
     ],
     "tbn": [
