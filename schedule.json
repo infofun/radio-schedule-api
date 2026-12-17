@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at": "2026-12-17 05:05:22",
+  "updated_at": "2026-12-17 10:05:20",
   "channels": {
     "kbs1": [
       {
@@ -2812,6 +2812,278 @@
         "start_time": "22:00",
         "end_time": "00:00",
         "frequency": "99.1MHz"
+      }
+    ],
+    "obs": [
+      {
+        "title": "(재) 모닝브레이크 3부",
+        "start_time": "00:00",
+        "end_time": "01:00",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "(재) 모닝브레이크 4부",
+        "start_time": "01:00",
+        "end_time": "02:00",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "(재) 오늘의 기후 1부",
+        "start_time": "02:00",
+        "end_time": "03:00",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "(재) 오늘의 기후 2부",
+        "start_time": "03:00",
+        "end_time": "04:00",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "(재) 돈키오테 1부",
+        "start_time": "04:00",
+        "end_time": "05:00",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "(재) 돈키오테 2부",
+        "start_time": "05:00",
+        "end_time": "06:00",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "오늘의 음악",
+        "start_time": "06:00",
+        "end_time": "07:00",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "김준호의 굿모닝 OBS 1부",
+        "start_time": "07:00",
+        "end_time": "07:30",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "김준호의 굿모닝 OBS 2부",
+        "start_time": "07:30",
+        "end_time": "08:00",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "김준호의 굿모닝 OBS 3부",
+        "start_time": "08:00",
+        "end_time": "08:30",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "김준호의 굿모닝 OBS 4부",
+        "start_time": "08:30",
+        "end_time": "09:00",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "모닝브레이크 1부",
+        "start_time": "09:00",
+        "end_time": "09:30",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "모닝브레이크 2부",
+        "start_time": "09:30",
+        "end_time": "10:00",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "OBS라디오 10시 뉴스",
+        "start_time": "10:00",
+        "end_time": "10:04",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "모닝브레이크 3부",
+        "start_time": "10:04",
+        "end_time": "10:30",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "모닝브레이크 4부",
+        "start_time": "10:30",
+        "end_time": "11:00",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "모닝브레이크 5부",
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "모닝브레이크 6부",
+        "start_time": "11:30",
+        "end_time": "12:00",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "OBS라디오 정오 뉴스",
+        "start_time": "12:00",
+        "end_time": "12:04",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "뮤직 EXPRESS 1부",
+        "start_time": "12:04",
+        "end_time": "12:30",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "뮤직 EXPRESS 2부",
+        "start_time": "12:30",
+        "end_time": "13:00",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "뮤직 EXPRESS 3부",
+        "start_time": "13:00",
+        "end_time": "13:30",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "뮤직 EXPRESS 4부",
+        "start_time": "13:30",
+        "end_time": "14:00",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "OBS라디오 2시 뉴스",
+        "start_time": "14:00",
+        "end_time": "14:04",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "돈키오테 1부",
+        "start_time": "14:04",
+        "end_time": "14:30",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "돈키오테 2부",
+        "start_time": "14:30",
+        "end_time": "15:00",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "돈키오테 3부",
+        "start_time": "15:00",
+        "end_time": "15:30",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "돈키오테 4부",
+        "start_time": "15:30",
+        "end_time": "16:00",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "OBS라디오 4시 뉴스",
+        "start_time": "16:00",
+        "end_time": "16:04",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "파워라이브 1부",
+        "start_time": "16:04",
+        "end_time": "16:30",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "파워라이브 2부",
+        "start_time": "16:30",
+        "end_time": "17:00",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "파워라이브 3부",
+        "start_time": "17:00",
+        "end_time": "17:30",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "파워라이브 4부",
+        "start_time": "17:30",
+        "end_time": "18:00",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "오늘의 기후 1부",
+        "start_time": "18:00",
+        "end_time": "18:30",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "오늘의 기후 2부",
+        "start_time": "18:30",
+        "end_time": "19:00",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "오늘의 기후 3부",
+        "start_time": "19:00",
+        "end_time": "19:30",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "오늘의 기후 4부",
+        "start_time": "19:30",
+        "end_time": "20:00",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "논스톱 뮤직 1부",
+        "start_time": "20:00",
+        "end_time": "20:30",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "논스톱 뮤직 2부",
+        "start_time": "20:30",
+        "end_time": "21:00",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "논스톱 뮤직 3부",
+        "start_time": "21:00",
+        "end_time": "21:30",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "논스톱 뮤직 4부",
+        "start_time": "21:30",
+        "end_time": "22:00",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "OBS 뉴스10",
+        "start_time": "22:00",
+        "end_time": "22:30",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "나만의 Playlist",
+        "start_time": "22:30",
+        "end_time": "23:00",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "(재) 모닝브레이크 1부",
+        "start_time": "23:00",
+        "end_time": "23:30",
+        "frequency": "99.9MHz"
+      },
+      {
+        "title": "(재) 모닝브레이크 2부",
+        "start_time": "23:30",
+        "end_time": "",
+        "frequency": "99.9MHz"
       }
     ],
     "tbn": [
