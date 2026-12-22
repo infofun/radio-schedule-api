@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "updated_at": "2026-12-22 10:05:26",
+  "date": "2026-12-23",
+  "updated_at": "2026-12-23 00:05:26",
   "channels": {
     "kbs1": [
       {
@@ -594,7 +594,7 @@
         "frequency": "106.1MHz"
       },
       {
-        "title": "이슬기의 해피타임 연말특집 <세상의 모든 동호회 > 줌바와 사람들 (2회 특집)",
+        "title": "이슬기의 해피타임",
         "start_time": "18:00",
         "end_time": "19:00",
         "frequency": "106.1MHz"
@@ -1284,8 +1284,32 @@
         "frequency": "89.1MHz"
       },
       {
-        "title": "계획정파",
+        "title": "폴킴의 가요광장",
         "start_time": "02:00",
+        "end_time": "02:59",
+        "frequency": "89.1MHz"
+      },
+      {
+        "title": "재난재해 예방캠페인",
+        "start_time": "02:59",
+        "end_time": "03:00",
+        "frequency": "89.1MHz"
+      },
+      {
+        "title": "사랑하기 좋은 날 이금희입니다",
+        "start_time": "03:00",
+        "end_time": "03:58",
+        "frequency": "89.1MHz"
+      },
+      {
+        "title": "쿨FM 홍보스파트",
+        "start_time": "03:58",
+        "end_time": "04:00",
+        "frequency": "89.1MHz"
+      },
+      {
+        "title": "사랑하기 좋은 날 이금희입니다",
+        "start_time": "04:00",
         "end_time": "05:00",
         "frequency": "89.1MHz"
       }
@@ -2961,7 +2985,7 @@
     "gugak": [
       {
         "title": "송지원의 국악산책(재)",
-        "start_time": "00:00",
+        "start_time": "",
         "end_time": "02:00",
         "frequency": "99.1MHz"
       },
