@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "updated_at": "2026-12-23 10:05:24",
+  "date": "2026-12-24",
+  "updated_at": "2026-12-24 00:05:26",
   "channels": {
     "kbs1": [
       {
@@ -600,7 +600,7 @@
         "frequency": "106.1MHz"
       },
       {
-        "title": "이슬기의 해피타임 연말특집 <세상의 모든 동호회 > 줌바와 사람들 (2회 특집)",
+        "title": "이슬기의 해피타임",
         "start_time": "19:00",
         "end_time": "20:00",
         "frequency": "106.1MHz"
@@ -1200,14 +1200,8 @@
         "frequency": "89.1MHz"
       },
       {
-        "title": "라디오 정보센터 뉴스",
-        "start_time": "18:30",
-        "end_time": "18:31",
-        "frequency": "89.1MHz"
-      },
-      {
         "title": "사랑하기 좋은 날 이금희입니다",
-        "start_time": "18:31",
+        "start_time": "18:30",
         "end_time": "19:00",
         "frequency": "89.1MHz"
       },
@@ -1552,7 +1546,7 @@
         "frequency": "91.9MHz"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 핫차트 아핫",
         "start_time": "22:00",
         "end_time": "00:00",
         "frequency": "91.9MHz"
@@ -2985,7 +2979,7 @@
     "gugak": [
       {
         "title": "송지원의 국악산책(재)",
-        "start_time": "00:00",
+        "start_time": "",
         "end_time": "02:00",
         "frequency": "99.1MHz"
       },
@@ -3150,13 +3144,13 @@
     ],
     "ebs": [
       {
-        "title": "야사시이 초급 일본어",
+        "title": "타노시이 중급 일본어",
         "start_time": "05:00",
         "end_time": "05:20",
         "frequency": "104.5MHz"
       },
       {
-        "title": "초급 중국어",
+        "title": "중급 중국어",
         "start_time": "05:20",
         "end_time": "05:40",
         "frequency": "104.5MHz"
