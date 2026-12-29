@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-29",
-  "updated_at": "2026-12-29 10:05:23",
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30 00:05:41",
   "channels": {
     "kbs1": [
       {
@@ -1000,14 +1000,8 @@
         "frequency": "93.1MHz"
       },
       {
-        "title": "FM 실황음악",
+        "title": "2026년 12월 클래식FM 실황특집 중계방송",
         "start_time": "20:00",
-        "end_time": "21:40",
-        "frequency": "93.1MHz"
-      },
-      {
-        "title": "정다운 가곡",
-        "start_time": "21:40",
         "end_time": "22:00",
         "frequency": "93.1MHz"
       },
@@ -1732,12 +1726,12 @@
       {
         "title": "애프터클럽",
         "start_time": "01:00",
-        "end_time": "02:00",
+        "end_time": "03:00",
         "frequency": "107.7MHz"
       },
       {
-        "title": "파워FM 정기정파",
-        "start_time": "02:00",
+        "title": "파워 스테이션",
+        "start_time": "03:00",
         "end_time": "05:00",
         "frequency": "107.7MHz"
       },
@@ -1810,14 +1804,14 @@
     ],
     "sbsLove": [
       {
-        "title": "러브FM 정기정파",
+        "title": "Love 20",
         "start_time": "02:00",
-        "end_time": "05:00",
+        "end_time": "04:00",
         "frequency": "103.5MHz"
       },
       {
         "title": "OLDIES 20",
-        "start_time": "05:00",
+        "start_time": "04:00",
         "end_time": "06:00",
         "frequency": "103.5MHz"
       },
@@ -1950,8 +1944,14 @@
         "frequency": "인터넷 전용(고릴라M)"
       },
       {
-        "title": "고릴라M 정기정파",
+        "title": "Relax 20 (재)",
         "start_time": "02:00",
+        "end_time": "04:00",
+        "frequency": "인터넷 전용(고릴라M)"
+      },
+      {
+        "title": "K-POP 20 (재)",
+        "start_time": "04:00",
         "end_time": "05:00",
         "frequency": "인터넷 전용(고릴라M)"
       },
@@ -2979,7 +2979,7 @@
     "gugak": [
       {
         "title": "송지원의 국악산책(재)",
-        "start_time": "00:00",
+        "start_time": "",
         "end_time": "02:00",
         "frequency": "99.1MHz"
       },
