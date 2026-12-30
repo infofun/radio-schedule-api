@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updated_at": "2026-12-30 05:05:41",
+  "updated_at": "2026-12-30 10:05:25",
   "channels": {
     "kbs1": [
       {
@@ -3060,6 +3060,86 @@
         "start_time": "22:00",
         "end_time": "00:00",
         "frequency": "99.1MHz"
+      }
+    ],
+    "tbn": [
+      {
+        "title": "굿모닝 코리아",
+        "start_time": "06:00",
+        "end_time": "07:00",
+        "frequency": "100.5MHz"
+      },
+      {
+        "title": "출발! 경인대행진",
+        "start_time": "07:00",
+        "end_time": "08:52",
+        "frequency": "100.5MHz"
+      },
+      {
+        "title": "tbn 특별기획 우리의 생명이 가장 중요합니다.",
+        "start_time": "08:52",
+        "end_time": "09:00",
+        "frequency": "100.5MHz"
+      },
+      {
+        "title": "스튜디오 1005",
+        "start_time": "09:00",
+        "end_time": "11:00",
+        "frequency": "100.5MHz"
+      },
+      {
+        "title": "김경식의 오토쇼 으라차차",
+        "start_time": "11:00",
+        "end_time": "12:05",
+        "frequency": "100.5MHz"
+      },
+      {
+        "title": "김효진, 양상국의 12시에 만나요",
+        "start_time": "12:05",
+        "end_time": "14:05",
+        "frequency": "100.5MHz"
+      },
+      {
+        "title": "tbn 차차차 (경인)",
+        "start_time": "14:05",
+        "end_time": "16:05",
+        "frequency": "100.5MHz"
+      },
+      {
+        "title": "강민규의 4시의 라디오",
+        "start_time": "16:05",
+        "end_time": "17:00",
+        "frequency": "100.5MHz"
+      },
+      {
+        "title": "달리는 라디오 (경인)",
+        "start_time": "17:00",
+        "end_time": "19:00",
+        "frequency": "100.5MHz"
+      },
+      {
+        "title": "7시의 가요산책",
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "frequency": "100.5MHz"
+      },
+      {
+        "title": "김승현의 가요본색",
+        "start_time": "20:00",
+        "end_time": "22:00",
+        "frequency": "100.5MHz"
+      },
+      {
+        "title": "최지은의 야호(夜好)라디오",
+        "start_time": "22:00",
+        "end_time": "00:00",
+        "frequency": "100.5MHz"
+      },
+      {
+        "title": "tbn플레이리스트",
+        "start_time": "00:00",
+        "end_time": "",
+        "frequency": "100.5MHz"
       }
     ],
     "ebs": [
