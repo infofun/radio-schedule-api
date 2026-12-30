@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "updated_at": "2026-12-30 10:05:25",
+  "date": "2026-12-31",
+  "updated_at": "2026-12-31 00:05:44",
   "channels": {
     "kbs1": [
       {
@@ -424,14 +424,8 @@
         "frequency": "97.3MHz"
       },
       {
-        "title": "기상통보",
+        "title": "KBS 뉴스 9 (1TV 수중계)",
         "start_time": "23:55",
-        "end_time": "00:00",
-        "frequency": "97.3MHz"
-      },
-      {
-        "title": "1R 24시뉴스",
-        "start_time": "00:00",
         "end_time": "00:05",
         "frequency": "97.3MHz"
       },
@@ -782,14 +776,8 @@
         "frequency": "104.9MHz"
       },
       {
-        "title": "3R 14시뉴스",
+        "title": "출발 멋진 인생 이지연입니다 <2026년 노래마당 연말특집 왕중왕전>",
         "start_time": "14:00",
-        "end_time": "14:05",
-        "frequency": "104.9MHz"
-      },
-      {
-        "title": "출발 멋진 인생, 이지연입니다",
-        "start_time": "14:05",
         "end_time": "15:00",
         "frequency": "104.9MHz"
       },
@@ -1000,8 +988,14 @@
         "frequency": "93.1MHz"
       },
       {
-        "title": "2026년 12월 클래식FM 실황특집 중계방송",
+        "title": "FM 실황음악",
         "start_time": "20:00",
+        "end_time": "21:40",
+        "frequency": "93.1MHz"
+      },
+      {
+        "title": "정다운 가곡",
+        "start_time": "21:40",
         "end_time": "22:00",
         "frequency": "93.1MHz"
       },
@@ -1194,14 +1188,8 @@
         "frequency": "89.1MHz"
       },
       {
-        "title": "라디오 정보센터 뉴스",
-        "start_time": "18:30",
-        "end_time": "18:31",
-        "frequency": "89.1MHz"
-      },
-      {
         "title": "사랑하기 좋은 날 이금희입니다",
-        "start_time": "18:31",
+        "start_time": "18:30",
         "end_time": "19:00",
         "frequency": "89.1MHz"
       },
@@ -1546,13 +1534,13 @@
         "frequency": "91.9MHz"
       },
       {
-        "title": "제로베이스원의 친한친구",
+        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
         "start_time": "22:00",
         "end_time": "00:00",
         "frequency": "91.9MHz"
       },
       {
-        "title": "FM영화음악 김세윤입니다",
+        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
         "start_time": "00:00",
         "end_time": "01:00",
         "frequency": "91.9MHz"
@@ -2979,7 +2967,7 @@
     "gugak": [
       {
         "title": "송지원의 국악산책(재)",
-        "start_time": "00:00",
+        "start_time": "",
         "end_time": "02:00",
         "frequency": "99.1MHz"
       },
@@ -3144,13 +3132,13 @@
     ],
     "ebs": [
       {
-        "title": "야사시이 초급 일본어",
+        "title": "타노시이 중급 일본어",
         "start_time": "05:00",
         "end_time": "05:20",
         "frequency": "104.5MHz"
       },
       {
-        "title": "초급 중국어",
+        "title": "중급 중국어",
         "start_time": "05:20",
         "end_time": "05:40",
         "frequency": "104.5MHz"
