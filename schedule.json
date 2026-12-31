@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "updated_at": "2026-12-31 10:05:23",
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01 00:05:22",
   "channels": {
     "kbs1": [
       {
@@ -58,7 +58,7 @@
         "frequency": "97.3MHz"
       },
       {
-        "title": "수신료 스파트",
+        "title": "콩 스파트",
         "start_time": "07:57",
         "end_time": "07:58",
         "frequency": "97.3MHz"
@@ -106,7 +106,7 @@
         "frequency": "97.3MHz"
       },
       {
-        "title": "<성공예감 이대호입니다> 연말 기획",
+        "title": "성공예감 이대호입니다",
         "start_time": "09:05",
         "end_time": "09:57",
         "frequency": "97.3MHz"
@@ -130,7 +130,7 @@
         "frequency": "97.3MHz"
       },
       {
-        "title": "<성공예감 이대호입니다> 연말 기획",
+        "title": "성공예감 이대호입니다",
         "start_time": "10:05",
         "end_time": "10:53",
         "frequency": "97.3MHz"
@@ -186,12 +186,12 @@
       {
         "title": "1R 정오 종합뉴스",
         "start_time": "12:00",
-        "end_time": "12:20",
+        "end_time": "12:15",
         "frequency": "97.3MHz"
       },
       {
         "title": "세상의 모든 정보",
-        "start_time": "12:20",
+        "start_time": "12:15",
         "end_time": "12:55",
         "frequency": "97.3MHz"
       },
@@ -352,7 +352,7 @@
         "frequency": "97.3MHz"
       },
       {
-        "title": "1R 홍보 스파트",
+        "title": "수신료 스파트",
         "start_time": "20:28",
         "end_time": "20:29",
         "frequency": "97.3MHz"
@@ -424,8 +424,14 @@
         "frequency": "97.3MHz"
       },
       {
-        "title": "KBS 뉴스 9 (1TV 수중계)",
+        "title": "기상통보",
         "start_time": "23:55",
+        "end_time": "00:00",
+        "frequency": "97.3MHz"
+      },
+      {
+        "title": "1R 24시뉴스",
+        "start_time": "00:00",
         "end_time": "00:05",
         "frequency": "97.3MHz"
       },
@@ -442,7 +448,7 @@
         "frequency": "97.3MHz"
       },
       {
-        "title": "수신료 스파트",
+        "title": "1R 홍보 스파트",
         "start_time": "02:08",
         "end_time": "02:09",
         "frequency": "97.3MHz"
@@ -776,8 +782,14 @@
         "frequency": "104.9MHz"
       },
       {
-        "title": "출발 멋진 인생 이지연입니다 <2026년 노래마당 연말특집 왕중왕전>",
+        "title": "3R 14시뉴스",
         "start_time": "14:00",
+        "end_time": "14:05",
+        "frequency": "104.9MHz"
+      },
+      {
+        "title": "출발 멋진 인생, 이지연입니다",
+        "start_time": "14:05",
         "end_time": "15:00",
         "frequency": "104.9MHz"
       },
@@ -1378,12 +1390,12 @@
       {
         "title": "2시 종합 뉴스",
         "start_time": "14:00",
-        "end_time": "14:20",
+        "end_time": "14:10",
         "frequency": "95.9MHz"
       },
       {
         "title": "손태진의 트로트라디오",
-        "start_time": "14:20",
+        "start_time": "14:10",
         "end_time": "16:00",
         "frequency": "95.9MHz"
       },
@@ -1534,13 +1546,13 @@
         "frequency": "91.9MHz"
       },
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "IDOL RADIO 시즌4",
         "start_time": "22:00",
         "end_time": "00:00",
         "frequency": "91.9MHz"
       },
       {
-        "title": "IDOL RADIO 송년 및 신년 특집 생방송",
+        "title": "FM영화음악 김세윤입니다",
         "start_time": "00:00",
         "end_time": "01:00",
         "frequency": "91.9MHz"
@@ -1766,7 +1778,7 @@
         "frequency": "107.7MHz"
       },
       {
-        "title": "박소현의 러브게임",
+        "title": "박소현의 러브게임 신년특집 [다 이루어질꼬양~]",
         "start_time": "18:00",
         "end_time": "20:00",
         "frequency": "107.7MHz"
@@ -1858,14 +1870,14 @@
         "frequency": "103.5MHz"
       },
       {
-        "title": "SBS 낮 종합뉴스",
+        "title": "SBS 뉴스",
         "start_time": "14:00",
-        "end_time": "14:20",
+        "end_time": "14:05",
         "frequency": "103.5MHz"
       },
       {
         "title": "그대의 오후, 정엽입니다",
-        "start_time": "14:20",
+        "start_time": "14:05",
         "end_time": "16:00",
         "frequency": "103.5MHz"
       },
@@ -1906,14 +1918,8 @@
         "frequency": "103.5MHz"
       },
       {
-        "title": "SBS 뉴스",
-        "start_time": "22:00",
-        "end_time": "22:05",
-        "frequency": "103.5MHz"
-      },
-      {
         "title": "음악이 흐르는 밤, 박은경입니다",
-        "start_time": "22:05",
+        "start_time": "22:00",
         "end_time": "24:00",
         "frequency": "103.5MHz"
       },
@@ -2080,35 +2086,23 @@
       {
         "title": "뉴스START",
         "start_time": "05:00",
-        "end_time": "05:25",
+        "end_time": "05:20",
         "frequency": "94.5MHz"
       },
       {
-        "title": "듀에토의 더 클래식",
-        "start_time": "05:25",
-        "end_time": "05:45",
-        "frequency": "94.5MHz"
-      },
-      {
-        "title": "이원화 변호사의 사건X파일",
-        "start_time": "05:45",
+        "title": "스페셜 BGM 여행 1부",
+        "start_time": "05:20",
         "end_time": "06:00",
         "frequency": "94.5MHz"
       },
       {
         "title": "뉴스START",
         "start_time": "06:00",
-        "end_time": "06:18",
-        "frequency": "94.5MHz"
-      },
-      {
-        "title": "100년의 소리 : 간호로 지킨 나라",
-        "start_time": "06:18",
         "end_time": "06:20",
         "frequency": "94.5MHz"
       },
       {
-        "title": "굿모닝 경제 매거진 해 봅시다",
+        "title": "스페셜 BGM 여행 2부",
         "start_time": "06:20",
         "end_time": "06:57",
         "frequency": "94.5MHz"
@@ -2120,14 +2114,20 @@
         "frequency": "94.5MHz"
       },
       {
-        "title": "YTN 뉴스FM 아침 7시 뉴스",
+        "title": "뉴스START",
         "start_time": "07:00",
-        "end_time": "07:10",
+        "end_time": "07:18",
         "frequency": "94.5MHz"
       },
       {
-        "title": "장성철의 뉴스명당 1~2부",
-        "start_time": "07:10",
+        "title": "NEWS FM 날씨와 교통",
+        "start_time": "07:18",
+        "end_time": "07:20",
+        "frequency": "94.5MHz"
+      },
+      {
+        "title": "뉴스&뮤직",
+        "start_time": "07:20",
         "end_time": "07:57",
         "frequency": "94.5MHz"
       },
@@ -2138,8 +2138,20 @@
         "frequency": "94.5MHz"
       },
       {
-        "title": "장성철의 뉴스명당 3~4부",
+        "title": "뉴스와이드",
         "start_time": "08:00",
+        "end_time": "08:18",
+        "frequency": "94.5MHz"
+      },
+      {
+        "title": "NEWS FM 날씨와 교통",
+        "start_time": "08:18",
+        "end_time": "08:20",
+        "frequency": "94.5MHz"
+      },
+      {
+        "title": "뉴스&뮤직",
+        "start_time": "08:20",
         "end_time": "08:57",
         "frequency": "94.5MHz"
       },
@@ -2150,14 +2162,20 @@
         "frequency": "94.5MHz"
       },
       {
-        "title": "YTN 뉴스FM 아침 9시 뉴스",
+        "title": "뉴스와이드",
         "start_time": "09:00",
-        "end_time": "09:10",
+        "end_time": "09:18",
         "frequency": "94.5MHz"
       },
       {
-        "title": "조태현의 생생경제 1~2부",
-        "start_time": "09:10",
+        "title": "NEWS FM 날씨와 교통",
+        "start_time": "09:18",
+        "end_time": "09:20",
+        "frequency": "94.5MHz"
+      },
+      {
+        "title": "뉴스&뮤직",
+        "start_time": "09:20",
         "end_time": "09:57",
         "frequency": "94.5MHz"
       },
@@ -2168,20 +2186,20 @@
         "frequency": "94.5MHz"
       },
       {
-        "title": "뉴스퀘어 10AM",
+        "title": "뉴스와이드",
         "start_time": "10:00",
-        "end_time": "10:15",
+        "end_time": "10:18",
         "frequency": "94.5MHz"
       },
       {
-        "title": "조인섭 변호사의 상담소",
-        "start_time": "10:15",
-        "end_time": "10:30",
+        "title": "NEWS FM 날씨와 교통",
+        "start_time": "10:18",
+        "end_time": "10:20",
         "frequency": "94.5MHz"
       },
       {
-        "title": "슬기로운 라디오생활 1부",
-        "start_time": "10:30",
+        "title": "뉴스&뮤직",
+        "start_time": "10:20",
         "end_time": "10:57",
         "frequency": "94.5MHz"
       },
@@ -2192,8 +2210,20 @@
         "frequency": "94.5MHz"
       },
       {
-        "title": "슬기로운 라디오생활 2~3부",
+        "title": "뉴스와이드",
         "start_time": "11:00",
+        "end_time": "11:18",
+        "frequency": "94.5MHz"
+      },
+      {
+        "title": "NEWS FM 날씨와 교통",
+        "start_time": "11:18",
+        "end_time": "11:20",
+        "frequency": "94.5MHz"
+      },
+      {
+        "title": "뉴스&뮤직",
+        "start_time": "11:20",
         "end_time": "11:57",
         "frequency": "94.5MHz"
       },
@@ -2204,26 +2234,20 @@
         "frequency": "94.5MHz"
       },
       {
-        "title": "YTN 뉴스FM 정오뉴스",
+        "title": "뉴스와이드",
         "start_time": "12:00",
-        "end_time": "12:08",
+        "end_time": "12:18",
         "frequency": "94.5MHz"
       },
       {
-        "title": "톡톡! 뉴스와 상식",
-        "start_time": "12:08",
-        "end_time": "12:10",
+        "title": "NEWS FM 날씨와 교통",
+        "start_time": "12:18",
+        "end_time": "12:20",
         "frequency": "94.5MHz"
       },
       {
-        "title": "뉴스NOW",
-        "start_time": "12:10",
-        "end_time": "12:55",
-        "frequency": "94.5MHz"
-      },
-      {
-        "title": "100년의 소리 : 간호로 지킨 나라",
-        "start_time": "12:55",
+        "title": "뉴스&트롯",
+        "start_time": "12:20",
         "end_time": "12:57",
         "frequency": "94.5MHz"
       },
@@ -2234,14 +2258,20 @@
         "frequency": "94.5MHz"
       },
       {
-        "title": "뉴스NOW",
+        "title": "뉴스와이드",
         "start_time": "13:00",
-        "end_time": "13:40",
+        "end_time": "13:18",
         "frequency": "94.5MHz"
       },
       {
-        "title": "이원화 변호사의 사건X파일",
-        "start_time": "13:40",
+        "title": "NEWS FM 날씨와 교통",
+        "start_time": "13:18",
+        "end_time": "13:20",
+        "frequency": "94.5MHz"
+      },
+      {
+        "title": "뉴스&트롯",
+        "start_time": "13:20",
         "end_time": "13:57",
         "frequency": "94.5MHz"
       },
@@ -2252,14 +2282,20 @@
         "frequency": "94.5MHz"
       },
       {
-        "title": "뉴스퀘어 2PM",
+        "title": "YTN24",
         "start_time": "14:00",
-        "end_time": "14:55",
+        "end_time": "14:18",
         "frequency": "94.5MHz"
       },
       {
-        "title": "톡톡! 뉴스와 상식",
-        "start_time": "14:55",
+        "title": "NEWS FM 날씨와 교통",
+        "start_time": "14:18",
+        "end_time": "14:20",
+        "frequency": "94.5MHz"
+      },
+      {
+        "title": "뉴스&뮤직",
+        "start_time": "14:20",
         "end_time": "14:57",
         "frequency": "94.5MHz"
       },
@@ -2270,14 +2306,20 @@
         "frequency": "94.5MHz"
       },
       {
-        "title": "뉴스퀘어 2PM",
+        "title": "YTN24",
         "start_time": "15:00",
-        "end_time": "15:40",
+        "end_time": "15:18",
         "frequency": "94.5MHz"
       },
       {
-        "title": "조인섭 변호사의 상담소",
-        "start_time": "15:40",
+        "title": "NEWS FM 날씨와 교통",
+        "start_time": "15:18",
+        "end_time": "15:20",
+        "frequency": "94.5MHz"
+      },
+      {
+        "title": "뉴스&뮤직",
+        "start_time": "15:20",
         "end_time": "15:57",
         "frequency": "94.5MHz"
       },
@@ -2288,13 +2330,19 @@
         "frequency": "94.5MHz"
       },
       {
-        "title": "뉴스ON",
+        "title": "뉴스와이드",
         "start_time": "16:00",
+        "end_time": "16:18",
+        "frequency": "94.5MHz"
+      },
+      {
+        "title": "NEWS FM 날씨와 교통",
+        "start_time": "16:18",
         "end_time": "16:20",
         "frequency": "94.5MHz"
       },
       {
-        "title": "굿머니 굿라이프",
+        "title": "뉴스&뮤직",
         "start_time": "16:20",
         "end_time": "16:57",
         "frequency": "94.5MHz"
@@ -2306,8 +2354,20 @@
         "frequency": "94.5MHz"
       },
       {
-        "title": "(돌아온) 이동형의 뉴스 정면승부 1~2부",
+        "title": "뉴스와이드",
         "start_time": "17:00",
+        "end_time": "17:18",
+        "frequency": "94.5MHz"
+      },
+      {
+        "title": "NEWS FM 날씨와 교통",
+        "start_time": "17:18",
+        "end_time": "17:20",
+        "frequency": "94.5MHz"
+      },
+      {
+        "title": "뉴스&뮤직",
+        "start_time": "17:20",
         "end_time": "17:57",
         "frequency": "94.5MHz"
       },
@@ -2318,26 +2378,20 @@
         "frequency": "94.5MHz"
       },
       {
-        "title": "(돌아온) 이동형의 뉴스 정면승부 3부",
+        "title": "뉴스와이드",
         "start_time": "18:00",
-        "end_time": "18:30",
+        "end_time": "18:18",
         "frequency": "94.5MHz"
       },
       {
-        "title": "YTN 뉴스FM 저녁 뉴스",
-        "start_time": "18:30",
-        "end_time": "18:43",
+        "title": "NEWS FM 날씨와 교통",
+        "start_time": "18:18",
+        "end_time": "18:20",
         "frequency": "94.5MHz"
       },
       {
-        "title": "100년의 소리 : 간호로 지킨 나라",
-        "start_time": "18:43",
-        "end_time": "18:45",
-        "frequency": "94.5MHz"
-      },
-      {
-        "title": "이원화 변호사의 사건X파일",
-        "start_time": "18:45",
+        "title": "뉴스&뮤직",
+        "start_time": "18:20",
         "end_time": "18:57",
         "frequency": "94.5MHz"
       },
@@ -2348,8 +2402,20 @@
         "frequency": "94.5MHz"
       },
       {
-        "title": "뉴스PLUS",
+        "title": "뉴스와이드",
         "start_time": "19:00",
+        "end_time": "19:18",
+        "frequency": "94.5MHz"
+      },
+      {
+        "title": "NEWS FM 날씨와 교통",
+        "start_time": "19:18",
+        "end_time": "19:20",
+        "frequency": "94.5MHz"
+      },
+      {
+        "title": "뉴스&뮤직",
+        "start_time": "19:20",
         "end_time": "19:57",
         "frequency": "94.5MHz"
       },
@@ -2360,31 +2426,43 @@
         "frequency": "94.5MHz"
       },
       {
-        "title": "뉴스퀘어 8PM",
+        "title": "YTN24",
         "start_time": "20:00",
+        "end_time": "20:18",
+        "frequency": "94.5MHz"
+      },
+      {
+        "title": "NEWS FM 날씨와 교통",
+        "start_time": "20:18",
         "end_time": "20:20",
         "frequency": "94.5MHz"
       },
       {
-        "title": "듀에토의 더 클래식",
+        "title": "뉴스&뮤직",
         "start_time": "20:20",
-        "end_time": "20:40",
+        "end_time": "20:57",
         "frequency": "94.5MHz"
       },
       {
-        "title": "조인섭 변호사의 상담소",
-        "start_time": "20:40",
+        "title": "57분 날씨와 교통",
+        "start_time": "20:57",
         "end_time": "21:00",
         "frequency": "94.5MHz"
       },
       {
-        "title": "뉴스퀘어 8PM",
+        "title": "YTN24",
         "start_time": "21:00",
+        "end_time": "21:18",
+        "frequency": "94.5MHz"
+      },
+      {
+        "title": "NEWS FM 날씨와 교통",
+        "start_time": "21:18",
         "end_time": "21:20",
         "frequency": "94.5MHz"
       },
       {
-        "title": "굿머니 굿라이프",
+        "title": "뉴스&뮤직",
         "start_time": "21:20",
         "end_time": "21:57",
         "frequency": "94.5MHz"
@@ -2396,20 +2474,38 @@
         "frequency": "94.5MHz"
       },
       {
-        "title": "뉴스NIGHT",
+        "title": "뉴스와이드",
         "start_time": "22:00",
-        "end_time": "23:38",
+        "end_time": "22:18",
         "frequency": "94.5MHz"
       },
       {
-        "title": "톡톡! 뉴스와 상식",
-        "start_time": "23:38",
-        "end_time": "23:40",
+        "title": "NEWS FM 날씨와 교통",
+        "start_time": "22:18",
+        "end_time": "22:20",
         "frequency": "94.5MHz"
       },
       {
-        "title": "듀에토의 더 클래식",
-        "start_time": "23:40",
+        "title": "뉴스&뮤직",
+        "start_time": "22:20",
+        "end_time": "22:57",
+        "frequency": "94.5MHz"
+      },
+      {
+        "title": "57분 날씨와 교통",
+        "start_time": "22:57",
+        "end_time": "23:00",
+        "frequency": "94.5MHz"
+      },
+      {
+        "title": "뉴스와이드",
+        "start_time": "23:00",
+        "end_time": "23:20",
+        "frequency": "94.5MHz"
+      },
+      {
+        "title": "뉴스&뮤직",
+        "start_time": "23:20",
         "end_time": "",
         "frequency": "94.5MHz"
       }
@@ -2967,7 +3063,7 @@
     "gugak": [
       {
         "title": "송지원의 국악산책(재)",
-        "start_time": "00:00",
+        "start_time": "",
         "end_time": "02:00",
         "frequency": "99.1MHz"
       },
@@ -3032,13 +3128,13 @@
         "frequency": "99.1MHz"
       },
       {
-        "title": "FM국악당",
+        "title": "FM국악당 [광주]",
         "start_time": "20:00",
         "end_time": "21:00",
         "frequency": "99.1MHz"
       },
       {
-        "title": "구술프로젝트, 남기고 싶은 이야기 - 김선이 명창",
+        "title": "황인찬의 글과 음악의 온도",
         "start_time": "21:00",
         "end_time": "22:00",
         "frequency": "99.1MHz"
