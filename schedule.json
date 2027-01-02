@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updated_at": "2027-01-02 05:05:20",
+  "updated_at": "2027-01-02 10:05:30",
   "channels": {
     "kbs1": [
       {
@@ -3116,6 +3116,224 @@
         "start_time": "00:00",
         "end_time": "",
         "frequency": "100.5MHz"
+      }
+    ],
+    "ebs": [
+      {
+        "title": "타노시이 중급 일본어",
+        "start_time": "05:00",
+        "end_time": "05:20",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "중급 중국어",
+        "start_time": "05:20",
+        "end_time": "05:40",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "김대균 토익킹",
+        "start_time": "05:40",
+        "end_time": "06:00",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "Easy Writing",
+        "start_time": "06:00",
+        "end_time": "06:20",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "귀가 트이는 영어",
+        "start_time": "06:20",
+        "end_time": "06:40",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "입이 트이는 영어",
+        "start_time": "06:40",
+        "end_time": "07:00",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "Start English(영어회화 레벨1)",
+        "start_time": "07:00",
+        "end_time": "07:20",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "Easy English(영어회화 레벨2)",
+        "start_time": "07:20",
+        "end_time": "07:40",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "Power English(영어회화 레벨3)",
+        "start_time": "07:40",
+        "end_time": "08:00",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "최수진의 모닝 스페셜(1부)",
+        "start_time": "08:00",
+        "end_time": "09:00",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "최수진의 모닝 스페셜(2부)",
+        "start_time": "09:00",
+        "end_time": "10:00",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "정경의 클래식 클래식(1부)",
+        "start_time": "10:00",
+        "end_time": "11:00",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "정경의 클래식 클래식(2부)",
+        "start_time": "11:00",
+        "end_time": "12:00",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "윤고은의 EBS 북 카페(1부)(월)(선별재방)",
+        "start_time": "12:00",
+        "end_time": "13:00",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "윤고은의 EBS 북 카페(2부)(월)(선별재방)",
+        "start_time": "13:00",
+        "end_time": "14:00",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "이승열의 세계 음악 기행(1부)",
+        "start_time": "14:00",
+        "end_time": "15:00",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "이승열의 세계 음악 기행(2부)",
+        "start_time": "15:00",
+        "end_time": "16:00",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "아이돌 한국어(화)(선별재방)",
+        "start_time": "16:00",
+        "end_time": "17:00",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "이브닝 스페셜(1부)(수)(선별재방)",
+        "start_time": "17:00",
+        "end_time": "18:00",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "이브닝 스페셜(2부)(수)(선별재방)",
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "Start English(영어회화 레벨1)(재)",
+        "start_time": "19:00",
+        "end_time": "19:20",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "Easy English(영어회화 레벨2)(재)",
+        "start_time": "19:20",
+        "end_time": "19:40",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "Power English(영어회화 레벨3)(재)",
+        "start_time": "19:40",
+        "end_time": "20:00",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "윤고은의 EBS 북 카페(1부)(수)(선별재방)",
+        "start_time": "20:00",
+        "end_time": "21:00",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "윤고은의 EBS 북 카페(2부)(수)(선별재방)",
+        "start_time": "21:00",
+        "end_time": "22:00",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "야사시이 초급 일본어(월)(재)(전주재방)",
+        "start_time": "22:00",
+        "end_time": "22:20",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "야사시이 초급 일본어(화)(재)(전주재방)",
+        "start_time": "22:20",
+        "end_time": "22:40",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "야사시이 초급 일본어(수)(재)(전주재방)",
+        "start_time": "22:40",
+        "end_time": "23:00",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "초급 중국어(월)(재)(전주재방)",
+        "start_time": "23:00",
+        "end_time": "23:20",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "초급 중국어(화)(재)(전주재방)",
+        "start_time": "23:20",
+        "end_time": "23:40",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "초급 중국어(수)(재)(전주재방)",
+        "start_time": "23:40",
+        "end_time": "00:00",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "이승열의 세계 음악 기행(1부)(재)",
+        "start_time": "00:00",
+        "end_time": "01:00",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "이승열의 세계 음악 기행(2부)(재)",
+        "start_time": "01:00",
+        "end_time": "02:01",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "정파1",
+        "start_time": "02:01",
+        "end_time": "03:00",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "정파2",
+        "start_time": "03:00",
+        "end_time": "04:00",
+        "frequency": "104.5MHz"
+      },
+      {
+        "title": "정파3",
+        "start_time": "04:00",
+        "end_time": "",
+        "frequency": "104.5MHz"
       }
     ]
   }
